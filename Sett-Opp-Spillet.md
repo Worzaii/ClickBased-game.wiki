@@ -7,7 +7,7 @@ Vær ops på at database.sql vil prøve å lage egen database kalt mafia_no_net 
 Når dette er gjort, så må du enten gå inn på PHPMyAdmin eller kjøre inn SQL spørring mot databasen via et annet program.
 Kjør inn følgende spørring:
 
-`INSERT INTO mafia_no_net.users(user,pass,mail,status) VALUES('Admin',MD5(SHA1("DittPassordHer")),'webserver.local','1');`
+`INSERT INTO mafia_no_net.users(user,pass,mail,status,profile,modgrunn,modav,ip,regip,reghostname,hostname,lastdato,regdato,note,vervetav,kodehem) VALUES('Admin',MD5(SHA1("Admin")),'webserver.local','1','','','','','','','',UNIX_TIMESTAMP(),UNIX_TIMESTAMP(),'',0,'');`
 
 Ignorer feil som oppstår, men påse at brukeren er opprettet.
 Status er den som bestemmer hva brukeren er i spillet, 1 i dette tilfellet er administrator.
